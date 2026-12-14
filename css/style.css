@@ -1,0 +1,76 @@
+/* Page and text */
+body {
+  background-color: #FFFFFF;
+  color: #000000;
+  font-size: 1rem;
+  max-width: 50rem;
+  margin: auto;
+  padding: 1rem;
+}
+
+p {
+  color: #000000;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+a, h1, h2, h3 {
+  color: #783600;
+}
+
+h1 {
+  font-size: 2rem;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.5rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+/* Header and navigation */
+header p {
+  font-weight: bold;
+}
+
+nav li {
+  margin-bottom: 8px;
+}
+
+/* Introduction and schedule */
+#hero, #schedule {
+  background-color: #FFF0C2;
+  padding: 1rem;
+  border: 2px solid #783600;
+  border-radius: 8px;
+}
+
+#hero p {
+  font-style: italic;
+}
+
+/* Registration form */
+form {
+  border: 2px solid #783600;
+}
+
+.form-field {
+  margin-bottom: 10px;
+}
+
+.form-field input, select, textarea, button {
+  font-size: 1rem;
+}
+
+button {
+  background-color: #FFF0C2;
+  color: #000000;
+}
+
+/* Footer */
+footer p {
+  text-align: center;
+}
