@@ -1,1 +1,1 @@
-Learning plan 7 external stylesheet
+Learning plan 7 external stylesheet for Intro to Web Dev
