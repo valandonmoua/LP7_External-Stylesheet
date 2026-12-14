@@ -4,9 +4,13 @@
 }
 
 :root {
+    /* Background color for the entire page */
   --page-background: #FFF8E7;
+    /* Color for paragraph text */
   --text-color: #3A2418;
+    /* Color for links */
   --link-color: #7A3B10;
+    /* Brown color for headings, borders and the festival banner */
   --festival-brown: #6B4423;
 }
 
